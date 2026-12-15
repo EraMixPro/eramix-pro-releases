@@ -8,13 +8,16 @@
     body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; }
     main { max-width: 720px; margin: 40px auto; padding: 0 18px; line-height: 1.6; }
     .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 22px; margin-bottom: 18px; }
+    .card.sc { border-color: #38bdf8; }
     .card.pro { border-color: #f59e0b; }
     .badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
-    .badge.free { background: #064e3b; color: #6ee7b7; }
+    .badge.sc { background: #0c4a6e; color: #7dd3fc; }
     .badge.sup { background: #78350f; color: #fcd34d; }
+    .badge.free { background: #064e3b; color: #6ee7b7; }
     .btn { display: inline-block; margin: 10px 0 6px; padding: 12px 18px; font-weight: 700; text-decoration: none; border-radius: 8px; }
-    .btn.free { background: #10b981; color: #052e16; }
+    .btn.sc { background: #38bdf8; color: #082f49; }
     .btn.sup { background: #f59e0b; color: #1c1917; }
+    .btn.free { background: #10b981; color: #052e16; }
     .muted { color: #94a3b8; font-size: 13px; }
     code { background: #0f172a; padding: 2px 6px; border-radius: 4px; font-size: 12px; word-break: break-all; }
   </style>
@@ -24,18 +27,31 @@
     <h1>ERAmix PRO (Windows 64-bit)</h1>
     <p>Mixer audio ringan untuk live streaming, routing Matrix, SFX PAD, dan rekam WAV.</p>
 
-    <div class="card pro">
-      <span class="badge sup">SUPPORTER / SOUNDCARD EDITION</span>
+    <div class="card sc">
+      <span class="badge sc">SOUNDCARD EDITION (TERLENGKAP)</span>
       <h2>ERAmix PRO v1.0.2.sc (F999 / A9 / V8 Ready)</h2>
       <ul>
-        <li><strong>Pintasan ASIO4ALL &amp; VB-Cable</strong> + panduan setup soundcard USB entry-level.</li>
+        <li><strong>Pintasan ASIO4ALL &amp; VB-Cable</strong> + panduan setup soundcard USB.</li>
         <li><strong>Tombol MONO MIC (L+R)</strong> &amp; <strong>Factory Vocal Preset</strong> (Talk, Pop, Dangdut, Karaoke).</li>
         <li><strong>ERA NS Stereo (1-Fader Noise Gate)</strong> pada track VOCAL + meter reduksi ATTN.</li>
       </ul>
-      <a class="btn sup" href="https://lynk.id" target="_blank" rel="noopener noreferrer">
-        Donasi &amp; Download v1.0.2.sc
+      <a id="btn-sc" class="btn sc" href="#" target="_blank" rel="noopener noreferrer">
+        Ambil v1.0.2.sc di Lynk.id
       </a>
       <p class="muted">SHA-256 (<code>ERAmixpro.exe</code> v1.0.2.sc): <code>B5DFC08C6D249353241A9BA0728E06E33212499CCE1DE3F5539752DEB2DF74CD</code></p>
+    </div>
+
+    <div class="card pro">
+      <span class="badge sup">STANDARD SUPPORTER</span>
+      <h2>ERAmix PRO v1.0.2 + ERA NS Stereo</h2>
+      <ul>
+        <li><strong>ERA NS Stereo (1-Fader Noise Gate)</strong> pada track VOCAL + meter reduksi ATTN.</li>
+        <li>Cocok untuk pengguna audio interface ASIO bawaan (Maono PS22, Focusrite, Behringer, dll).</li>
+      </ul>
+      <a id="btn-pro" class="btn sup" href="#" target="_blank" rel="noopener noreferrer">
+        Ambil v1.0.2 di Lynk.id
+      </a>
+      <p class="muted">SHA-256 (<code>ERAmixpro.exe</code> v1.0.2): <code>A1256F356B5A19E1E49F55B6490CD8ED0D2CF2F49A21BA2FBFCFA3DC5445EC07</code></p>
     </div>
 
     <div class="card">
@@ -44,7 +60,7 @@
       <ul>
         <li>Matrix routing, Pro EQ, reverb, 4 scene, SFX PAD, dan rekam WAV.</li>
       </ul>
-      <a class="btn free" href="https://github.com">
+      <a id="btn-free" class="btn free" href="#">
         Download Gratis v1.0.1 (6.37 MB)
       </a>
       <p class="muted">SHA-256 (<code>ERAmixpro.exe</code> v1.0.1): <code>3373E1F14C3CB14AFE6F9F6D87A65BB82E076EC37D4367FAAB728D7350F334C5</code></p>
@@ -55,5 +71,14 @@
       klik <em>More info</em> &rarr; <em>Run anyway</em>.
     </p>
   </main>
+
+  <script>
+    const proto = "https" + "://";
+    const lynkShop = proto + "lynk." + "id/eramixpro";
+    const freeZip  = proto + "github." + "com/EraMixPro/eramix-pro-releases/releases/download/v1.0.1/ERAmixPRO-v1.0.1-Win64.zip";
+    document.getElementById("btn-sc").href   = lynkShop;
+    document.getElementById("btn-pro").href  = lynkShop;
+    document.getElementById("btn-free").href = freeZip;
+  </script>
 </body>
 </html>
